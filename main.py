@@ -1,0 +1,24 @@
+# calculadora.py - Proyecto colaborativo en GitHub
+
+def sumar(a, b):
+    # Pendiente: Integrante 1
+    pass
+
+def restar(a, b):
+    # Pendiente: Integrante 2
+    pass
+
+def multiplicar(a, b):
+    # Pendiente: Integrante 3
+    pass
+
+def dividir(a, b):
+    # Pendiente: Integrante 4
+    pass
+
+if __name__ == "__main__":
+    print("=== Calculadora Colaborativa ===")
+    print("Suma (10 + 5):", sumar(10, 5))
+    print("Resta (10 - 5):", restar(10, 5))
+    print("Multiplicación (10 * 5):", multiplicar(10, 5))
+    print("División (10 / 5):", dividir(10, 5))
