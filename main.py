@@ -14,6 +14,7 @@ def multiplicar(a, b):
 
 def dividir(a, b):
     # Pendiente: Integrante 4
+    # Yo no se dividir
     pass
 
 if __name__ == "__main__":
