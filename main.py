@@ -9,12 +9,10 @@ def sumar(a, b):
 def restar(a, b):
     #Esto es de antonio pero no lo puede modificar por que es admin jaja eminem
     return a-b
-    pass
 
 def multiplicar(a, b):
     #Multiplicar como jesus con los peces
     return a*b
-    pass
 
 def dividir(a, b):
     if b == 0:
