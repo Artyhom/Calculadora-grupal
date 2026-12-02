@@ -2,9 +2,9 @@
 
 def sumar(a, b):
     # Pendiente: Integrante 1
-    a + b
+    return a + b
     # Yo marco edite no miento puse esto jaja
-    #ya porfavor
+    #ya porfavor wuwuwwuwuwuwuuwuwuwwuwuwuwuw
 
 def restar(a, b):
     # Pendiente: Integrante 2
