@@ -2,7 +2,9 @@
 
 def sumar(a, b):
     # Pendiente: Integrante 1
-    pass
+    a + b
+    # Yo marco edite no miento puse esto jaja
+    #ya porfavor
 
 def restar(a, b):
     # Pendiente: Integrante 2
