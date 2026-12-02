@@ -5,11 +5,13 @@ def sumar(a, b):
     pass
 
 def restar(a, b):
-    # Pendiente: Integrante 2
+    #Esto es de antonio pero no lo puede modificar por que es admin jaja eminem
+    return a-b
     pass
 
 def multiplicar(a, b):
-    # Pendiente: Integrante 3
+    #Multiplicar como jesus con los peces
+    return a*b
     pass
 
 def dividir(a, b):
