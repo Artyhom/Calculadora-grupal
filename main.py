@@ -13,7 +13,10 @@ def multiplicar(a, b):
     pass
 
 def dividir(a, b):
-    # Pendiente: Integrante 4
+    if b == 0:
+        return "Error: División por cero"
+    if b != 0:
+        return a / b
     # Yo no se dividir
     pass
 
