@@ -20,7 +20,6 @@ def dividir(a, b):
     if b != 0:
         return a / b
     # Yo no se dividir
-    pass
 
 if __name__ == "__main__":
     print("=== Calculadora Colaborativa ===")
