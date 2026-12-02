@@ -1,0 +1,9 @@
+# AQUI aparecera los integrantes del equipo
+
+### 1.Antonio Alarcon Figueroa 22580095
+
+### 2.
+
+### 3.
+
+### 4.
