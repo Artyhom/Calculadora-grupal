@@ -22,3 +22,5 @@ if __name__ == "__main__":
     print("Resta (10 - 5):", restar(10, 5))
     print("Multiplicación (10 * 5):", multiplicar(10, 5))
     print("División (10 / 5):", dividir(10, 5))
+
+    print("cambio rapido")
