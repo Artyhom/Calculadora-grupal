@@ -2,7 +2,7 @@
 
 ### 1.Antonio Alarcon Figueroa 22580095
 
-### 2.
+### 2.Jair Azael Solis Cervantes 22580093
 
 ### 3.
 
